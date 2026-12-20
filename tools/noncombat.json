@@ -1,0 +1,37 @@
+{
+"obstacle":[
+["Tight squeeze","Warm air escapes through a crack."],
+["Height or depth","A bell rope ends high above the floor."],
+["Extreme heat or cold","The flagstones glow through the snow."],
+["Poisonous air","Dead flies line the bottom stair."],
+["No breathable air","The last air pocket is shrinking."],
+["Lost sense","Even a lit torch casts no light here."],
+["Hidden mechanism","A latch clicks behind solid stone."],
+["Territorial boundary","Every trail stops at a ring of scent."],
+["Weight limit","A bridge slab sinks under a pebble."],
+["Fragile cargo","A glass egg cracks when tilted."],
+["Simultaneous triggers","The first lever resets at the second."],
+["Spiritual barrier","A ghost walks through a sealed arch."]],
+"complication":[
+["Preserve the return route","Who crosses last?"],
+["Carry a fragile object as well","What cushions it?"],
+["Leave no trace","What gives you away?"],
+["A lower-CR body has the ideal trait","What would you give up?"],
+["Two creatures must cooperate","How will they signal?"],
+["Conditions change in cycles","What warns of the shift?"],
+["Keep a bystander alive","Where is there shelter?"],
+["Spend a scarce resource","What can be recovered?"],
+["One clue is misleading","How can you test it?"],
+["The easy route harms someone","Who pays the price?"],
+["Each sense reveals a different clue","Who has the missing detail?"],
+["Success creates a new problem","What changes downstream?"]],
+"objective":[
+["Gain access","Everyone reaches the far side."],
+["Retrieve an artefact","Deliver it intact to its owner."],
+["Rescue a creature","Bring it out alive and willing."],
+["Restore a shrine","Its flame burns without fuel."],
+["Escape","Leave before the exit closes."],
+["Acquire information","Verify the answer with a test."],
+["Establish safe passage","A second group can follow unaided."],
+["Transport a living thing","It survives the journey in good health."]]
+}

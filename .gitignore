@@ -1,0 +1,40 @@
+# Local Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+/tools/build/
+/game-aids/build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.key
+*.pem
+/.codex/
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Optional upstream checkout
+bestiary/
+
+# Private monster material, including source files and generated cards
+/non-srd

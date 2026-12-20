@@ -1,0 +1,5 @@
+# The full simulation compares these archived outputs byte for byte.
+tools/arena/cells.csv -text
+tools/arena/summary.csv -text
+tools/arena/Encounter-Results.md -text
+tools/arena/srd/* -text

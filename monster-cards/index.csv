@@ -1,0 +1,320 @@
+name,CR,PR,XP,source_first,source_last,deck_first,deck_last,pdf
+Aboleth,10,13,"5,900",261,261,1,2,cards/CR-10/aboleth-CR-10.pdf
+Acolyte,1/4,2,50,395,395,3,4,cards/CR-1_4/acolyte-CR-1_4.pdf
+Adult Black Dragon,14,17,"11,500",281,281,5,6,cards/CR-14/adult-black-dragon-CR-14.pdf
+Adult Blue Dragon,16,19,"15,000",283,283,7,8,cards/CR-16/adult-blue-dragon-CR-16.pdf
+Adult Brass Dragon,13,16,"10,000",291,292,9,10,cards/CR-13/adult-brass-dragon-CR-13.pdf
+Adult Bronze Dragon,15,18,"13,000",294,294,11,14,cards/CR-15/adult-bronze-dragon-CR-15.pdf
+Adult Copper Dragon,14,17,"11,500",296,297,15,16,cards/CR-14/adult-copper-dragon-CR-14.pdf
+Adult Gold Dragon,17,20,"18,000",299,300,17,20,cards/CR-17/adult-gold-dragon-CR-17.pdf
+Adult Green Dragon,15,18,"13,000",285,285,21,22,cards/CR-15/adult-green-dragon-CR-15.pdf
+Adult Red Dragon,17,20,"18,000",287,287,23,24,cards/CR-17/adult-red-dragon-CR-17.pdf
+Adult Silver Dragon,16,19,"15,000",302,303,25,28,cards/CR-16/adult-silver-dragon-CR-16.pdf
+Adult White Dragon,13,16,"10,000",289,290,29,30,cards/CR-13/adult-white-dragon-CR-13.pdf
+Air Elemental,5,8,"1,800",305,306,31,32,cards/CR-5/air-elemental-CR-5.pdf
+Ancient Black Dragon,21,24,"33,000",280,281,33,34,cards/CR-21/ancient-black-dragon-CR-21.pdf
+Ancient Blue Dragon,23,26,"50,000",282,283,35,36,cards/CR-23/ancient-blue-dragon-CR-23.pdf
+Ancient Brass Dragon,20,23,"25,000",290,291,37,40,cards/CR-20/ancient-brass-dragon-CR-20.pdf
+Ancient Bronze Dragon,22,25,"41,000",293,294,41,44,cards/CR-22/ancient-bronze-dragon-CR-22.pdf
+Ancient Copper Dragon,21,24,"33,000",295,296,45,48,cards/CR-21/ancient-copper-dragon-CR-21.pdf
+Ancient Gold Dragon,24,27,"62,000",298,299,49,52,cards/CR-24/ancient-gold-dragon-CR-24.pdf
+Ancient Green Dragon,22,25,"41,000",284,285,53,54,cards/CR-22/ancient-green-dragon-CR-22.pdf
+Ancient Red Dragon,24,27,"62,000",286,287,55,56,cards/CR-24/ancient-red-dragon-CR-24.pdf
+Ancient Silver Dragon,23,26,"50,000",301,302,57,60,cards/CR-23/ancient-silver-dragon-CR-23.pdf
+Ancient White Dragon,20,23,"25,000",288,289,61,62,cards/CR-20/ancient-white-dragon-CR-20.pdf
+Androsphinx,17,20,"18,000",347,348,63,64,cards/CR-17/androsphinx-CR-17.pdf
+Animated Armor,1,4,200,263,264,65,66,cards/CR-1/animated-armor-CR-1.pdf
+Ankheg,2,5,450,264,265,67,68,cards/CR-2/ankheg-CR-2.pdf
+Ape,1/2,3,100,366,366,69,70,cards/CR-1_2/ape-CR-1_2.pdf
+Archmage,12,15,"8,400",395,396,71,72,cards/CR-12/archmage-CR-12.pdf
+Assassin,8,11,"3,900",396,396,73,74,cards/CR-8/assassin-CR-8.pdf
+Avatar of Death,—,—,0,218,218,75,76,cards/CR-unrated/avatar-of-death-CR-unrated.pdf
+Awakened Shrub,0,0,10,366,366,77,78,cards/CR-0/awakened-shrub-CR-0.pdf
+Awakened Tree,2,5,450,366,366,79,80,cards/CR-2/awakened-tree-CR-2.pdf
+Axe Beak,1/4,2,50,366,367,81,82,cards/CR-1_4/axe-beak-CR-1_4.pdf
+Azer,2,5,450,265,265,83,84,cards/CR-2/azer-CR-2.pdf
+Baboon,0,0,10,367,367,85,86,cards/CR-0/baboon-CR-0.pdf
+Badger,0,0,10,367,367,87,88,cards/CR-0/badger-CR-0.pdf
+Balor,19,22,"22,000",270,270,89,90,cards/CR-19/balor-CR-19.pdf
+Bandit,1/8,1,25,396,397,91,92,cards/CR-1_8/bandit-CR-1_8.pdf
+Bandit Captain,2,5,450,397,397,93,94,cards/CR-2/bandit-captain-CR-2.pdf
+Barbed Devil,5,8,"1,800",274,274,95,96,cards/CR-5/barbed-devil-CR-5.pdf
+Basilisk,3,6,700,265,265,97,98,cards/CR-3/basilisk-CR-3.pdf
+Bat,0,0,10,367,367,99,100,cards/CR-0/bat-CR-0.pdf
+Bearded Devil,3,6,700,274,275,101,102,cards/CR-3/bearded-devil-CR-3.pdf
+Behir,11,14,"7,200",265,266,103,104,cards/CR-11/behir-CR-11.pdf
+Berserker,2,5,450,397,397,105,106,cards/CR-2/berserker-CR-2.pdf
+Black Bear,1/2,3,100,367,368,107,108,cards/CR-1_2/black-bear-CR-1_2.pdf
+Black Dragon Wyrmling,2,5,450,282,282,109,110,cards/CR-2/black-dragon-wyrmling-CR-2.pdf
+Black Pudding,4,7,"1,100",337,337,111,112,cards/CR-4/black-pudding-CR-4.pdf
+Blink Dog,1/4,2,50,368,368,113,114,cards/CR-1_4/blink-dog-CR-1_4.pdf
+Blood Hawk,1/8,1,25,368,368,115,116,cards/CR-1_8/blood-hawk-CR-1_8.pdf
+Blue Dragon Wyrmling,3,6,700,284,284,117,118,cards/CR-3/blue-dragon-wyrmling-CR-3.pdf
+Boar,1/4,2,50,368,369,119,120,cards/CR-1_4/boar-CR-1_4.pdf
+Bone Devil,9,12,"5,000",275,275,121,122,cards/CR-9/bone-devil-CR-9.pdf
+Brass Dragon Wyrmling,1,4,200,292,293,123,124,cards/CR-1/brass-dragon-wyrmling-CR-1.pdf
+Bronze Dragon Wyrmling,2,5,450,295,295,125,126,cards/CR-2/bronze-dragon-wyrmling-CR-2.pdf
+Brown Bear,1,4,200,369,369,127,128,cards/CR-1/brown-bear-CR-1.pdf
+Bugbear,1,4,200,266,266,129,130,cards/CR-1/bugbear-CR-1.pdf
+Bulette,5,8,"1,800",266,267,131,132,cards/CR-5/bulette-CR-5.pdf
+Camel,1/8,1,25,369,369,133,134,cards/CR-1_8/camel-CR-1_8.pdf
+Cat,0,0,10,369,369,135,136,cards/CR-0/cat-CR-0.pdf
+Centaur,2,5,450,267,267,137,138,cards/CR-2/centaur-CR-2.pdf
+Chain Devil,8,11,"3,900",275,276,139,140,cards/CR-8/chain-devil-CR-8.pdf
+Chimera,6,9,"2,300",267,267,141,142,cards/CR-6/chimera-CR-6.pdf
+Chuul,4,7,"1,100",267,268,143,144,cards/CR-4/chuul-CR-4.pdf
+Clay Golem,9,12,"5,000",315,316,145,146,cards/CR-9/clay-golem-CR-9.pdf
+Cloaker,8,11,"3,900",268,268,147,148,cards/CR-8/cloaker-CR-8.pdf
+Cloud Giant,9,12,"5,000",312,312,149,150,cards/CR-9/cloud-giant-CR-9.pdf
+Cockatrice,1/2,3,100,268,269,151,152,cards/CR-1_2/cockatrice-CR-1_2.pdf
+Commoner,0,0,10,398,398,153,154,cards/CR-0/commoner-CR-0.pdf
+Constrictor Snake,1/4,2,50,369,370,155,156,cards/CR-1_4/constrictor-snake-CR-1_4.pdf
+Copper Dragon Wyrmling,1,4,200,298,298,157,158,cards/CR-1/copper-dragon-wyrmling-CR-1.pdf
+Couatl,4,7,"1,100",269,269,159,160,cards/CR-4/couatl-CR-4.pdf
+Crab,0,0,10,370,370,161,162,cards/CR-0/crab-CR-0.pdf
+Crocodile,1/2,3,100,370,370,163,164,cards/CR-1_2/crocodile-CR-1_2.pdf
+Cult Fanatic,2,5,450,398,398,165,166,cards/CR-2/cult-fanatic-CR-2.pdf
+Cultist,1/8,1,25,398,398,167,168,cards/CR-1_8/cultist-CR-1_8.pdf
+Darkmantle,1/2,3,100,269,270,169,170,cards/CR-1_2/darkmantle-CR-1_2.pdf
+Death Dog,1,4,200,370,370,171,172,cards/CR-1/death-dog-CR-1.pdf
+Deer,0,0,10,370,371,173,174,cards/CR-0/deer-CR-0.pdf
+Deva,10,13,"5,900",261,262,175,176,cards/CR-10/deva-CR-10.pdf
+Dire Wolf,1,4,200,371,371,177,178,cards/CR-1/dire-wolf-CR-1.pdf
+Djinni,11,14,"7,200",310,310,179,180,cards/CR-11/djinni-CR-11.pdf
+Doppelganger,3,6,700,279,280,181,182,cards/CR-3/doppelganger-CR-3.pdf
+Draft Horse,1/4,2,50,371,371,183,184,cards/CR-1_4/draft-horse-CR-1_4.pdf
+Dragon Turtle,17,20,"18,000",303,304,185,186,cards/CR-17/dragon-turtle-CR-17.pdf
+Dretch,1/4,2,50,270,271,187,188,cards/CR-1_4/dretch-CR-1_4.pdf
+Drider,6,9,"2,300",304,304,189,190,cards/CR-6/drider-CR-6.pdf
+Druid,2,5,450,398,399,191,192,cards/CR-2/druid-CR-2.pdf
+Dryad,1,4,200,304,305,193,194,cards/CR-1/dryad-CR-1.pdf
+Duergar,1,4,200,305,305,195,196,cards/CR-1/duergar-CR-1.pdf
+Dust Mephit,1/2,3,100,330,331,197,198,cards/CR-1_2/dust-mephit-CR-1_2.pdf
+Eagle,0,0,10,371,371,199,200,cards/CR-0/eagle-CR-0.pdf
+Earth Elemental,5,8,"1,800",306,306,201,202,cards/CR-5/earth-elemental-CR-5.pdf
+Efreeti,11,14,"7,200",310,310,203,204,cards/CR-11/efreeti-CR-11.pdf
+Elephant,4,7,"1,100",371,372,205,206,cards/CR-4/elephant-CR-4.pdf
+"Elf, Drow",1/4,2,50,307,308,207,208,cards/CR-1_4/elf-drow-CR-1_4.pdf
+Elk,1/4,2,50,372,372,209,210,cards/CR-1_4/elk-CR-1_4.pdf
+Erinyes,12,15,"8,400",276,276,211,212,cards/CR-12/erinyes-CR-12.pdf
+Ettercap,2,5,450,308,308,213,214,cards/CR-2/ettercap-CR-2.pdf
+Ettin,4,7,"1,100",308,308,215,216,cards/CR-4/ettin-CR-4.pdf
+Fire Elemental,5,8,"1,800",306,307,217,218,cards/CR-5/fire-elemental-CR-5.pdf
+Fire Giant,9,12,"5,000",312,313,219,220,cards/CR-9/fire-giant-CR-9.pdf
+Flesh Golem,5,8,"1,800",316,316,221,222,cards/CR-5/flesh-golem-CR-5.pdf
+Flying Snake,1/8,1,25,372,372,223,224,cards/CR-1_8/flying-snake-CR-1_8.pdf
+Flying Sword,1/4,2,50,264,264,225,226,cards/CR-1_4/flying-sword-CR-1_4.pdf
+Frog,0,0,0,372,372,227,228,cards/CR-0/frog-CR-0.pdf
+Frost Giant,8,11,"3,900",313,313,229,230,cards/CR-8/frost-giant-CR-8.pdf
+Gargoyle,2,5,450,309,309,231,232,cards/CR-2/gargoyle-CR-2.pdf
+Gelatinous Cube,2,5,450,337,338,233,234,cards/CR-2/gelatinous-cube-CR-2.pdf
+Ghast,2,5,450,311,312,235,236,cards/CR-2/ghast-CR-2.pdf
+Ghost,4,7,"1,100",311,311,237,238,cards/CR-4/ghost-CR-4.pdf
+Ghoul,1,4,200,312,312,239,240,cards/CR-1/ghoul-CR-1.pdf
+Giant Ape,7,10,"2,900",373,373,241,242,cards/CR-7/giant-ape-CR-7.pdf
+Giant Badger,1/4,2,50,373,373,243,244,cards/CR-1_4/giant-badger-CR-1_4.pdf
+Giant Bat,1/4,2,50,373,373,245,246,cards/CR-1_4/giant-bat-CR-1_4.pdf
+Giant Boar,2,5,450,373,374,247,248,cards/CR-2/giant-boar-CR-2.pdf
+Giant Centipede,1/4,2,50,374,374,249,250,cards/CR-1_4/giant-centipede-CR-1_4.pdf
+Giant Constrictor Snake,2,5,450,374,374,251,252,cards/CR-2/giant-constrictor-snake-CR-2.pdf
+Giant Crab,1/8,1,25,374,374,253,254,cards/CR-1_8/giant-crab-CR-1_8.pdf
+Giant Crocodile,5,8,"1,800",374,375,255,256,cards/CR-5/giant-crocodile-CR-5.pdf
+Giant Eagle,1,4,200,375,375,257,258,cards/CR-1/giant-eagle-CR-1.pdf
+Giant Elk,2,5,450,375,375,259,260,cards/CR-2/giant-elk-CR-2.pdf
+Giant Fire Beetle,0,0,10,375,376,261,262,cards/CR-0/giant-fire-beetle-CR-0.pdf
+Giant Fly,—,—,—,222,222,263,264,cards/CR-unrated/giant-fly-CR-unrated.pdf
+Giant Frog,1/4,2,50,376,376,265,266,cards/CR-1_4/giant-frog-CR-1_4.pdf
+Giant Goat,1/2,3,100,376,376,267,268,cards/CR-1_2/giant-goat-CR-1_2.pdf
+Giant Hyena,1,4,200,376,377,269,270,cards/CR-1/giant-hyena-CR-1.pdf
+Giant Lizard,1/4,2,50,377,377,271,272,cards/CR-1_4/giant-lizard-CR-1_4.pdf
+Giant Octopus,1,4,200,377,377,273,274,cards/CR-1/giant-octopus-CR-1.pdf
+Giant Owl,1/4,2,50,377,377,275,276,cards/CR-1_4/giant-owl-CR-1_4.pdf
+Giant Poisonous Snake,1/4,2,50,378,378,277,278,cards/CR-1_4/giant-poisonous-snake-CR-1_4.pdf
+Giant Rat,1/8,1,25,378,378,279,280,cards/CR-1_8/giant-rat-CR-1_8.pdf
+Giant Scorpion,3,6,700,378,378,281,282,cards/CR-3/giant-scorpion-CR-3.pdf
+Giant Sea Horse,1/2,3,100,378,379,283,284,cards/CR-1_2/giant-sea-horse-CR-1_2.pdf
+Giant Shark,5,8,"1,800",379,379,285,286,cards/CR-5/giant-shark-CR-5.pdf
+Giant Spider,1,4,200,379,379,287,288,cards/CR-1/giant-spider-CR-1.pdf
+Giant Toad,1,4,200,380,380,289,290,cards/CR-1/giant-toad-CR-1.pdf
+Giant Vulture,1,4,200,380,380,291,292,cards/CR-1/giant-vulture-CR-1.pdf
+Giant Wasp,1/2,3,100,380,381,293,294,cards/CR-1_2/giant-wasp-CR-1_2.pdf
+Giant Weasel,1/8,1,25,381,381,295,296,cards/CR-1_8/giant-weasel-CR-1_8.pdf
+Giant Wolf Spider,1/4,2,50,381,381,297,298,cards/CR-1_4/giant-wolf-spider-CR-1_4.pdf
+Gibbering Mouther,2,5,450,314,314,299,300,cards/CR-2/gibbering-mouther-CR-2.pdf
+Glabrezu,9,12,"5,000",271,271,301,302,cards/CR-9/glabrezu-CR-9.pdf
+Gladiator,5,8,"1,800",399,399,303,304,cards/CR-5/gladiator-CR-5.pdf
+Gnoll,1/2,3,100,314,315,305,306,cards/CR-1_2/gnoll-CR-1_2.pdf
+"Gnome, Deep (Svirfneblin)",1/2,3,100,315,315,307,308,cards/CR-1_2/gnome-deep-svirfneblin-CR-1_2.pdf
+Goat,0,0,10,381,382,309,310,cards/CR-0/goat-CR-0.pdf
+Goblin,1/4,2,50,315,315,311,312,cards/CR-1_4/goblin-CR-1_4.pdf
+Gold Dragon Wyrmling,3,6,700,300,301,313,314,cards/CR-3/gold-dragon-wyrmling-CR-3.pdf
+Gorgon,5,8,"1,800",317,318,315,316,cards/CR-5/gorgon-CR-5.pdf
+Gray Ooze,1/2,3,100,338,338,317,318,cards/CR-1_2/gray-ooze-CR-1_2.pdf
+Green Dragon Wyrmling,2,5,450,286,286,319,320,cards/CR-2/green-dragon-wyrmling-CR-2.pdf
+Green Hag,3,6,700,319,319,321,322,cards/CR-3/green-hag-CR-3.pdf
+Grick,2,5,450,318,318,323,324,cards/CR-2/grick-CR-2.pdf
+Griffon,2,5,450,318,318,325,326,cards/CR-2/griffon-CR-2.pdf
+Grimlock,1/4,2,50,318,319,327,328,cards/CR-1_4/grimlock-CR-1_4.pdf
+Guard,1/8,1,25,399,400,329,330,cards/CR-1_8/guard-CR-1_8.pdf
+Guardian Naga,10,13,"5,900",335,335,331,332,cards/CR-10/guardian-naga-CR-10.pdf
+Gynosphinx,11,14,"7,200",348,348,333,334,cards/CR-11/gynosphinx-CR-11.pdf
+Half--Red Dragon Veteran,5,8,"1,800",321,321,335,336,cards/CR-5/half-red-dragon-veteran-CR-5.pdf
+Harpy,1,4,200,321,321,337,338,cards/CR-1/harpy-CR-1.pdf
+Hawk,0,0,10,382,382,339,340,cards/CR-0/hawk-CR-0.pdf
+Hell Hound,3,6,700,321,322,341,342,cards/CR-3/hell-hound-CR-3.pdf
+Hezrou,8,11,"3,900",271,272,343,344,cards/CR-8/hezrou-CR-8.pdf
+Hill Giant,5,8,"1,800",313,313,345,346,cards/CR-5/hill-giant-CR-5.pdf
+Hippogriff,1,4,200,322,322,347,348,cards/CR-1/hippogriff-CR-1.pdf
+Hobgoblin,1/2,3,100,322,322,349,350,cards/CR-1_2/hobgoblin-CR-1_2.pdf
+Homunculus,0,0,10,322,323,351,352,cards/CR-0/homunculus-CR-0.pdf
+Horned Devil,11,14,"7,200",276,276,353,354,cards/CR-11/horned-devil-CR-11.pdf
+Hunter Shark,2,5,450,382,382,355,356,cards/CR-2/hunter-shark-CR-2.pdf
+Hydra,8,11,"3,900",323,323,357,358,cards/CR-8/hydra-CR-8.pdf
+Hyena,0,0,10,382,382,359,360,cards/CR-0/hyena-CR-0.pdf
+Ice Devil,14,17,"11,500",277,277,361,362,cards/CR-14/ice-devil-CR-14.pdf
+Ice Mephit,1/2,3,100,331,331,363,364,cards/CR-1_2/ice-mephit-CR-1_2.pdf
+Imp,1,4,200,277,278,365,366,cards/CR-1/imp-CR-1.pdf
+Invisible Stalker,6,9,"2,300",323,323,367,368,cards/CR-6/invisible-stalker-CR-6.pdf
+Iron Golem,16,19,"15,000",317,317,369,370,cards/CR-16/iron-golem-CR-16.pdf
+Jackal,0,0,10,382,383,371,372,cards/CR-0/jackal-CR-0.pdf
+Killer Whale,3,6,700,383,383,373,374,cards/CR-3/killer-whale-CR-3.pdf
+Knight,3,6,700,400,400,375,376,cards/CR-3/knight-CR-3.pdf
+Kobold,1/8,1,25,324,324,377,378,cards/CR-1_8/kobold-CR-1_8.pdf
+Kraken,23,26,"50,000",324,325,379,382,cards/CR-23/kraken-CR-23.pdf
+Lamia,4,7,"1,100",325,325,383,384,cards/CR-4/lamia-CR-4.pdf
+Lemure,0,0,10,278,278,385,386,cards/CR-0/lemure-CR-0.pdf
+Lich,21,24,"33,000",325,326,387,388,cards/CR-21/lich-CR-21.pdf
+Lion,1,4,200,383,383,389,390,cards/CR-1/lion-CR-1.pdf
+Lizard,0,0,10,383,383,391,392,cards/CR-0/lizard-CR-0.pdf
+Lizardfolk,1/2,3,100,326,326,393,394,cards/CR-1_2/lizardfolk-CR-1_2.pdf
+Mage,6,9,"2,300",400,400,395,396,cards/CR-6/mage-CR-6.pdf
+Magma Mephit,1/2,3,100,331,331,397,398,cards/CR-1_2/magma-mephit-CR-1_2.pdf
+Magmin,1/2,3,100,329,329,399,400,cards/CR-1_2/magmin-CR-1_2.pdf
+Mammoth,6,9,"2,300",384,384,401,402,cards/CR-6/mammoth-CR-6.pdf
+Manticore,3,6,700,329,330,403,404,cards/CR-3/manticore-CR-3.pdf
+Marilith,16,19,"15,000",272,272,405,406,cards/CR-16/marilith-CR-16.pdf
+Mastiff,1/8,1,25,384,384,407,408,cards/CR-1_8/mastiff-CR-1_8.pdf
+Medusa,6,9,"2,300",330,330,409,410,cards/CR-6/medusa-CR-6.pdf
+Merfolk,1/8,1,25,332,332,411,412,cards/CR-1_8/merfolk-CR-1_8.pdf
+Merrow,2,5,450,332,332,413,414,cards/CR-2/merrow-CR-2.pdf
+Mimic,2,5,450,332,333,415,416,cards/CR-2/mimic-CR-2.pdf
+Minotaur,3,6,700,333,333,417,418,cards/CR-3/minotaur-CR-3.pdf
+Minotaur Skeleton,2,5,450,346,346,419,420,cards/CR-2/minotaur-skeleton-CR-2.pdf
+Mule,1/8,1,25,384,384,421,422,cards/CR-1_8/mule-CR-1_8.pdf
+Mummy,3,6,700,333,334,423,424,cards/CR-3/mummy-CR-3.pdf
+Mummy Lord,15,18,"13,000",334,335,425,428,cards/CR-15/mummy-lord-CR-15.pdf
+Nalfeshnee,13,16,"10,000",272,273,429,430,cards/CR-13/nalfeshnee-CR-13.pdf
+Night Hag,5,8,"1,800",319,320,431,432,cards/CR-5/night-hag-CR-5.pdf
+Nightmare,3,6,700,336,336,433,434,cards/CR-3/nightmare-CR-3.pdf
+Noble,1/8,1,25,401,401,435,436,cards/CR-1_8/noble-CR-1_8.pdf
+Ochre Jelly,2,5,450,338,339,437,438,cards/CR-2/ochre-jelly-CR-2.pdf
+Octopus,0,0,10,384,385,439,440,cards/CR-0/octopus-CR-0.pdf
+Ogre,2,5,450,336,336,441,442,cards/CR-2/ogre-CR-2.pdf
+Ogre Zombie,2,5,450,357,357,443,444,cards/CR-2/ogre-zombie-CR-2.pdf
+Oni,7,10,"2,900",336,337,445,446,cards/CR-7/oni-CR-7.pdf
+Orc,1/2,3,100,339,339,447,448,cards/CR-1_2/orc-CR-1_2.pdf
+Otyugh,5,8,"1,800",339,339,449,450,cards/CR-5/otyugh-CR-5.pdf
+Owl,0,0,10,385,385,451,452,cards/CR-0/owl-CR-0.pdf
+Owlbear,3,6,700,339,340,453,454,cards/CR-3/owlbear-CR-3.pdf
+Panther,1/4,2,50,385,385,455,456,cards/CR-1_4/panther-CR-1_4.pdf
+Pegasus,2,5,450,340,340,457,458,cards/CR-2/pegasus-CR-2.pdf
+Phase Spider,3,6,700,385,386,459,460,cards/CR-3/phase-spider-CR-3.pdf
+Pit Fiend,20,23,"25,000",278,279,461,462,cards/CR-20/pit-fiend-CR-20.pdf
+Planetar,16,19,"15,000",262,262,463,464,cards/CR-16/planetar-CR-16.pdf
+Plesiosaurus,2,5,450,279,279,465,466,cards/CR-2/plesiosaurus-CR-2.pdf
+Poisonous Snake,1/8,1,25,386,386,467,468,cards/CR-1_8/poisonous-snake-CR-1_8.pdf
+Polar Bear,2,5,450,386,386,469,470,cards/CR-2/polar-bear-CR-2.pdf
+Pony,1/8,1,25,386,386,471,472,cards/CR-1_8/pony-CR-1_8.pdf
+Priest,2,5,450,401,401,473,474,cards/CR-2/priest-CR-2.pdf
+Pseudodragon,1/4,2,50,340,340,475,476,cards/CR-1_4/pseudodragon-CR-1_4.pdf
+Purple Worm,15,18,"13,000",340,341,477,478,cards/CR-15/purple-worm-CR-15.pdf
+Quasit,1,4,200,273,273,479,480,cards/CR-1/quasit-CR-1.pdf
+Quipper,0,0,10,387,387,481,482,cards/CR-0/quipper-CR-0.pdf
+Rakshasa,13,16,"10,000",341,341,483,484,cards/CR-13/rakshasa-CR-13.pdf
+Rat,0,0,10,387,387,485,486,cards/CR-0/rat-CR-0.pdf
+Raven,0,0,10,387,387,487,488,cards/CR-0/raven-CR-0.pdf
+Red Dragon Wyrmling,4,7,"1,100",288,288,489,490,cards/CR-4/red-dragon-wyrmling-CR-4.pdf
+Reef Shark,1/2,3,100,387,388,491,492,cards/CR-1_2/reef-shark-CR-1_2.pdf
+Remorhaz,11,14,"7,200",341,342,493,494,cards/CR-11/remorhaz-CR-11.pdf
+Rhinoceros,2,5,450,388,388,495,496,cards/CR-2/rhinoceros-CR-2.pdf
+Riding Horse,1/4,2,50,388,388,497,498,cards/CR-1_4/riding-horse-CR-1_4.pdf
+Roc,11,14,"7,200",342,342,499,500,cards/CR-11/roc-CR-11.pdf
+Roper,5,8,"1,800",342,343,501,502,cards/CR-5/roper-CR-5.pdf
+Rug of Smothering,2,5,450,264,264,503,504,cards/CR-2/rug-of-smothering-CR-2.pdf
+Rust Monster,1/2,3,100,343,343,505,506,cards/CR-1_2/rust-monster-CR-1_2.pdf
+Saber--Toothed Tiger,2,5,450,388,388,507,508,cards/CR-2/saber-toothed-tiger-CR-2.pdf
+Sahuagin,1/2,3,100,343,343,509,510,cards/CR-1_2/sahuagin-CR-1_2.pdf
+Salamander,5,8,"1,800",344,344,511,512,cards/CR-5/salamander-CR-5.pdf
+Satyr,1/2,3,100,344,344,513,514,cards/CR-1_2/satyr-CR-1_2.pdf
+Scorpion,0,0,10,388,389,515,516,cards/CR-0/scorpion-CR-0.pdf
+Scout,1/2,3,100,401,402,517,518,cards/CR-1_2/scout-CR-1_2.pdf
+Sea Hag,2,5,450,320,320,519,520,cards/CR-2/sea-hag-CR-2.pdf
+Sea Horse,0,0,0,389,389,521,522,cards/CR-0/sea-horse-CR-0.pdf
+Shadow,1/2,3,100,344,345,523,524,cards/CR-1_2/shadow-CR-1_2.pdf
+Shambling Mound,5,8,"1,800",345,345,525,526,cards/CR-5/shambling-mound-CR-5.pdf
+Shield Guardian,7,10,"2,900",345,346,527,528,cards/CR-7/shield-guardian-CR-7.pdf
+Shrieker,0,0,10,309,309,529,530,cards/CR-0/shrieker-CR-0.pdf
+Silver Dragon Wyrmling,2,5,450,303,303,531,532,cards/CR-2/silver-dragon-wyrmling-CR-2.pdf
+Skeleton,1/4,2,50,346,346,533,534,cards/CR-1_4/skeleton-CR-1_4.pdf
+Solar,21,24,"33,000",262,263,535,536,cards/CR-21/solar-CR-21.pdf
+Specter,1,4,200,346,347,537,538,cards/CR-1/specter-CR-1.pdf
+Spider,0,0,10,389,389,539,540,cards/CR-0/spider-CR-0.pdf
+Spirit Naga,8,11,"3,900",335,336,541,542,cards/CR-8/spirit-naga-CR-8.pdf
+Sprite,1/4,2,50,348,349,543,544,cards/CR-1_4/sprite-CR-1_4.pdf
+Spy,1,4,200,402,402,545,546,cards/CR-1/spy-CR-1.pdf
+Steam Mephit,1/4,2,50,331,332,547,548,cards/CR-1_4/steam-mephit-CR-1_4.pdf
+Stirge,1/8,1,25,349,349,549,550,cards/CR-1_8/stirge-CR-1_8.pdf
+Stone Giant,7,10,"2,900",313,313,551,552,cards/CR-7/stone-giant-CR-7.pdf
+Stone Golem,10,13,"5,900",317,317,553,554,cards/CR-10/stone-golem-CR-10.pdf
+Storm Giant,13,16,"10,000",313,314,555,556,cards/CR-13/storm-giant-CR-13.pdf
+Succubus/Incubus,4,7,"1,100",349,350,557,558,cards/CR-4/succubus-incubus-CR-4.pdf
+Swarm of Bats,1/4,2,50,389,389,559,560,cards/CR-1_4/swarm-of-bats-CR-1_4.pdf
+Swarm of Insects,1/2,3,100,389,390,561,562,cards/CR-1_2/swarm-of-insects-CR-1_2.pdf
+Swarm of Poisonous Snakes,2,5,450,390,390,563,564,cards/CR-2/swarm-of-poisonous-snakes-CR-2.pdf
+Swarm of Quippers,1,4,200,390,390,565,566,cards/CR-1/swarm-of-quippers-CR-1.pdf
+Swarm of Rats,1/4,2,50,390,391,567,568,cards/CR-1_4/swarm-of-rats-CR-1_4.pdf
+Swarm of Ravens,1/4,2,50,391,391,569,570,cards/CR-1_4/swarm-of-ravens-CR-1_4.pdf
+Tarrasque,30,33,"155,000",350,351,571,574,cards/CR-30/tarrasque-CR-30.pdf
+Thug,1/2,3,100,402,402,575,576,cards/CR-1_2/thug-CR-1_2.pdf
+Tiger,1,4,200,391,392,577,578,cards/CR-1/tiger-CR-1.pdf
+Treant,9,12,"5,000",351,351,579,580,cards/CR-9/treant-CR-9.pdf
+Tribal Warrior,1/8,1,25,402,403,581,582,cards/CR-1_8/tribal-warrior-CR-1_8.pdf
+Triceratops,5,8,"1,800",279,279,583,584,cards/CR-5/triceratops-CR-5.pdf
+Troll,5,8,"1,800",351,351,585,586,cards/CR-5/troll-CR-5.pdf
+Tyrannosaurus Rex,8,11,"3,900",279,279,587,588,cards/CR-8/tyrannosaurus-rex-CR-8.pdf
+Unicorn,5,8,"1,800",351,352,589,590,cards/CR-5/unicorn-CR-5.pdf
+Vampire,13,16,"10,000",352,353,591,594,cards/CR-13/vampire-CR-13.pdf
+Vampire Spawn,5,8,"1,800",354,354,595,596,cards/CR-5/vampire-spawn-CR-5.pdf
+Veteran,3,6,700,403,403,597,598,cards/CR-3/veteran-CR-3.pdf
+Violet Fungus,1/4,2,50,309,309,599,600,cards/CR-1_4/violet-fungus-CR-1_4.pdf
+Vrock,6,9,"2,300",273,274,601,602,cards/CR-6/vrock-CR-6.pdf
+Vulture,0,0,10,392,392,603,604,cards/CR-0/vulture-CR-0.pdf
+Warhorse,1/2,3,100,392,392,605,606,cards/CR-1_2/warhorse-CR-1_2.pdf
+Warhorse Skeleton,1/2,3,100,346,346,607,608,cards/CR-1_2/warhorse-skeleton-CR-1_2.pdf
+Water Elemental,5,8,"1,800",307,307,609,610,cards/CR-5/water-elemental-CR-5.pdf
+Weasel,0,0,10,392,392,611,612,cards/CR-0/weasel-CR-0.pdf
+Werebear,5,8,"1,800",326,327,613,614,cards/CR-5/werebear-CR-5.pdf
+Wereboar,4,7,"1,100",327,327,615,616,cards/CR-4/wereboar-CR-4.pdf
+Wererat,2,5,450,327,328,617,618,cards/CR-2/wererat-CR-2.pdf
+Weretiger,4,7,"1,100",328,328,619,620,cards/CR-4/weretiger-CR-4.pdf
+Werewolf,3,6,700,328,329,621,622,cards/CR-3/werewolf-CR-3.pdf
+White Dragon Wyrmling,2,5,450,290,290,623,624,cards/CR-2/white-dragon-wyrmling-CR-2.pdf
+Wight,3,6,700,354,355,625,626,cards/CR-3/wight-CR-3.pdf
+Will--o’--Wisp,2,5,450,355,355,627,628,cards/CR-2/will-o-wisp-CR-2.pdf
+Winter Wolf,3,6,700,392,393,629,630,cards/CR-3/winter-wolf-CR-3.pdf
+Wolf,1/4,2,50,393,393,631,632,cards/CR-1_4/wolf-CR-1_4.pdf
+Worg,1/2,3,100,393,393,633,634,cards/CR-1_2/worg-CR-1_2.pdf
+Wraith,5,8,"1,800",355,356,635,636,cards/CR-5/wraith-CR-5.pdf
+Wyvern,6,9,"2,300",356,356,637,638,cards/CR-6/wyvern-CR-6.pdf
+Xorn,5,8,"1,800",356,356,639,640,cards/CR-5/xorn-CR-5.pdf
+Young Black Dragon,7,10,"2,900",281,282,641,642,cards/CR-7/young-black-dragon-CR-7.pdf
+Young Blue Dragon,9,12,"5,000",283,284,643,644,cards/CR-9/young-blue-dragon-CR-9.pdf
+Young Brass Dragon,6,9,"2,300",292,292,645,646,cards/CR-6/young-brass-dragon-CR-6.pdf
+Young Bronze Dragon,8,11,"3,900",295,295,647,648,cards/CR-8/young-bronze-dragon-CR-8.pdf
+Young Copper Dragon,7,10,"2,900",297,298,649,650,cards/CR-7/young-copper-dragon-CR-7.pdf
+Young Gold Dragon,10,13,"5,900",300,300,651,652,cards/CR-10/young-gold-dragon-CR-10.pdf
+Young Green Dragon,8,11,"3,900",285,286,653,654,cards/CR-8/young-green-dragon-CR-8.pdf
+Young Red Dragon,10,13,"5,900",288,288,655,656,cards/CR-10/young-red-dragon-CR-10.pdf
+Young Silver Dragon,9,12,"5,000",303,303,657,658,cards/CR-9/young-silver-dragon-CR-9.pdf
+Young White Dragon,6,9,"2,300",290,290,659,660,cards/CR-6/young-white-dragon-CR-6.pdf
+Zombie,1/4,2,50,356,357,661,662,cards/CR-1_4/zombie-CR-1_4.pdf
